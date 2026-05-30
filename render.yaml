@@ -1,0 +1,9 @@
+services:
+  - type: web_service
+    name: phukienshop-api
+    env: node
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    root: .
+    plan: free

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Web Bán Phụ Kiện</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Phụ Kiện Shop</h1>
+    <p>Chuyên phụ kiện điện thoại, đồ công nghệ và quà tặng cá tính. Mua sắm dễ dàng, giao hàng nhanh chóng.</p>
+  </header>
+  <nav>
+    <a href="#noi-bat">Nổi bật</a>
+    <a href="#san-pham">Sản phẩm</a>
+    <a href="#dich-vu">Dịch vụ</a>
+    <a href="#lien-he">Liên hệ</a>
+  </nav>
+  <section class="hero">
+    <div class="hero-info">
+      <h2>Phụ kiện phong cách cho mọi thiết bị</h2>
+      <p>Khám phá tai nghe, ốp lưng, sạc dự phòng, đèn LED, dây cáp và nhiều món phụ kiện khác giúp bạn nổi bật mỗi ngày.</p>
+      <!-- Removed duplicate product cards from hero; they remain in the featured grid -->
+      <a class="btn-primary" href="#san-pham">Mua ngay</a>
+    </div>
+    <div class="hero-image">
+      <img src="images/headphone.jpg" alt="Bộ phụ kiện công nghệ" />
+    </div>
+  </section>
+
+  <section id="noi-bat" class="section">
+    <div class="section-title">
+      <div>
+        <h3>Sản phẩm nổi bật</h3>
+        <p>Top phụ kiện bán chạy và được ưa chuộng nhất hiện nay.</p>
+      </div>
+    </div>
+    <div class="product-grid">
+      <article class="product-card">
+        <img src="images/headphone.jpg" alt="Tai nghe không dây" />
+        <div class="product-content">
+          <h4>Tai nghe Bluetooth</h4>
+          <p>Âm thanh sống động, đeo êm và kết nối nhanh với điện thoại hoặc máy tính bảng.</p>
+          <span class="price">₫399.000</span>
+          <a class="buy-btn add-cart" href="#" data-price="399000">Thêm vào giỏ</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="images/op-lung-silicon.jpg" alt="Ốp lưng điện thoại" />
+        <div class="product-content">
+          <h4>Ốp lưng chống sốc</h4>
+          <p>Bảo vệ toàn diện, kiểu dáng thời trang và nhiều màu sắc phù hợp mọi máy.</p>
+          <span class="price">₫159.000</span>
+          <a class="buy-btn add-cart" href="#" data-price="159000">Thêm vào giỏ</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="images/sacduphong.jpg" alt="Sạc dự phòng" />
+        <div class="product-content">
+          <h4>Sạc dự phòng 10000mAh</h4>
+          <p>Thiết kế mỏng nhẹ, hỗ trợ sạc nhanh cho điện thoại và tai nghe không dây.</p>
+          <span class="price">₫249.000</span>
+          <a class="buy-btn add-cart" href="#" data-price="249000">Thêm vào giỏ</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="images/daysac.webp" alt="Dây sạc nhanh" />
+        <div class="product-content">
+          <h4>Dây sạc nhanh</h4>
+          <p>Dây sạc bền, hỗ trợ sạc nhanh và bền bỉ cho mọi thiết bị.</p>
+          <span class="price">₫89.000</span>
+          <a class="buy-btn add-cart" href="#" data-price="89000">Thêm vào giỏ</a>
+        </div>
+      </article>
+      <article class="product-card">
+        <img src="images/kinhcuongluc.webp" alt="Kính cường lực" />
+        <div class="product-content">
+          <h4>Kính cường lực</h4>
+          <p>Bảo vệ màn hình tối ưu, trong suốt và chống trầy xước hiệu quả.</p>
+          <span class="price">₫129.000</span>
+          <a class="buy-btn add-cart" href="#" data-price="129000">Thêm vào giỏ</a>
+        </div>
+      </article>
+    </div>
+    <div class="cart-summary">
+      <h3>Giỏ hàng nhanh</h3>
+      <p>Số sản phẩm đã chọn: <strong id="cart-count">0</strong></p>
+      <p>Tổng tiền: <strong id="cart-total">₫0</strong></p>
+      <div class="cart-summary-actions">
+        <button type="button" class="undo-btn" id="cart-undo" disabled>Hoàn tác</button>
+        <button type="button" class="clear-btn" id="cart-clear" disabled>Xóa giỏ</button>
+        <button type="button" class="checkout-btn" id="checkout-btn" disabled>Đặt hàng</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="san-pham" class="section">
+    <div class="section-title">
+      <div>
+        <h3>Danh mục phụ kiện</h3>
+        <p>Chọn theo dòng sản phẩm phù hợp với nhu cầu của bạn.</p>
+      </div>
+    </div>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Phụ kiện công nghệ</h4>
+        <p>Pin dự phòng, sạc nhanh, cáp USB-C, cáp Lightning, tai nghe và loa di động.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Ốp lưng & Bảo vệ</h4>
+        <p>Ốp chống sốc, ốp trong suốt, kính cường lực và phụ kiện trang trí điện thoại.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Phụ kiện thời trang</h4>
+        <p>Túi đeo, ví đựng đồ, móc khóa và phụ kiện quà tặng cá tính.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Đồ chơi LED</h4>
+        <p>Đèn LED trang trí, giá đỡ điện thoại, và các món đồ công nghệ sáng tạo.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="dich-vu" class="section">
+    <div class="section-title">
+      <div>
+        <h3>Dịch vụ của chúng tôi</h3>
+        <p>Giúp bạn mua sắm tiện lợi, an toàn và nhanh chóng.</p>
+      </div>
+    </div>
+    <div class="features">
+      <div class="feature-card">
+        <h4>Miễn phí giao hàng</h4>
+        <p>Giao hàng miễn phí cho đơn hàng từ 300.000₫ nội thành.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Đổi trả trong 7 ngày</h4>
+        <p>Đổi trả dễ dàng nếu sản phẩm lỗi hoặc không vừa ý.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Hỗ trợ 24/7</h4>
+        <p>Đội ngũ tư vấn luôn sẵn sàng hỗ trợ qua chat và hotline.</p>
+      </div>
+      <div class="feature-card">
+        <h4>Thanh toán linh hoạt</h4>
+        <p>Nhận thanh toán trực tuyến, chuyển khoản và khi nhận hàng.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer id="lien-he">
+    <p>Liên hệ: 0123 456 789 | Email: support@phukienshop.vn</p>
+    <p>© 2026 Phụ Kiện Shop. Mua sắm dễ dàng, giao nhanh trong ngày.</p>
+  </footer>
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
